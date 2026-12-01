@@ -12,13 +12,13 @@
     "openapi:test": "node scripts/openapi/test-compatibility.mjs"
   },
   "dependencies": {
-    "@apidevtools/swagger-parser": "^12.1.0",
-    "yaml": "^2.9.0"
+    "@apidevtools/swagger-parser": "^13.1.0",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.3",
-    "chokidar": "^5.0.0",
-    "concurrently": "^10.0.6",
+    "@tailwindcss/cli": "^4.3.5",
+    "chokidar": "^6.0.0",
+    "concurrently": "^10.0.7",
     "tailwindcss": "^4.3.2"
   }
 }
