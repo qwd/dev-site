@@ -33,5 +33,7 @@ The following WebAPI v7 services have been deprecated or discontinued.
 | Weather Alerts | `/v7/warning/now` | 2026-10-01 | [Link](https://blog.qweather.com/announce/weather-warning-webapi-v7-discontinue/) |
 | Grid Weather Forecast | `/v7/grid-weather/now`<br>`/v7/grid-weather/{days}`<br>`/v7/grid-weather/{hours}` | 2027-06-01 | [Link](https://blog.qweather.com/announce/weather-forecast-webapi-v7-discontinue/) |
 | City Weather Forecast | `/v7/weather/now`<br>`/v7/weather/{days}`<br>`/v7/weather/{hours}` | 2027-06-01 | [Link](https://blog.qweather.com/announce/weather-forecast-webapi-v7-discontinue/) |
+| Time Machine for Air Quality | `/v7/historical/air` | 2027-06-30 | [Link](https://blog.qweather.com/announce/time-machine-webapi-v7-discontinue/) |
+| Time Machine for Weather | `/v7/historical/weather` | 2027-06-30 | [Link](https://blog.qweather.com/announce/time-machine-webapi-v7-discontinue/) |
 
 [Download WebAPI v7 deprecated documents](https://dl.qweather.com/sites/dev/qweather-webapi-v7-deprecated-en.md)
