@@ -1,6 +1,7 @@
 ---
 title: SDK Configuration
 description: Learn how to install and configure the QWeather SDKs for iOS and Android.
+toc: false
 aliases:
 - "/docs/configuration/ios-sdk-config/"
 - "/docs/configuration/android-sdk-config/"

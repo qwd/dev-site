@@ -33,5 +33,7 @@ type: legacy-docs
 | 天气预警 | `/v7/warning/now` | 2026-10-01 | [查看](https://blog.qweather.com/announce/weather-warning-webapi-v7-discontinue/) |
 | 格点天气预报 | `/v7/grid-weather/now`<br>`/v7/grid-weather/{days}`<br>`/v7/grid-weather/{hours}` | 2027-06-01 | [查看](https://blog.qweather.com/announce/weather-forecast-webapi-v7-discontinue/) |
 | 城市天气预报 | `/v7/weather/now`<br>`/v7/weather/{days}`<br>`/v7/weather/{hours}` | 2027-06-01 | [查看](https://blog.qweather.com/announce/weather-forecast-webapi-v7-discontinue/) |
+| 空气质量时光机 | `/v7/historical/air` | 2027-06-30 | [查看](https://blog.qweather.com/announce/time-machine-webapi-v7-discontinue/) |
+| 天气时光机 | `/v7/historical/weather` | 2027-06-30 | [查看](https://blog.qweather.com/announce/time-machine-webapi-v7-discontinue/) |
 
 [下载 WebAPI v7 文档](https://dl.qweather.com/sites/dev/qweather-webapi-v7-deprecated-zh.md)

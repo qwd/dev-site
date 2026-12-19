@@ -1,6 +1,7 @@
 ---
 title: SDK 配置
 description: 了解如何安装和配置和风天气 iOS SDK 和 Android SDK。
+toc: false
 aliases:
 - "/docs/configuration/ios-sdk-config/"
 - "/docs/configuration/android-sdk-config/"
