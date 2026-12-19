@@ -7,7 +7,7 @@ translationKey: 0-api-time-machine
 
 The Time Machine API is temporarily unavailable to new users, we will be launching a new version soon.
 
-If you need historical observation data or reanalysis data covering a longer time period, please provide the following information and send an email to <sales@qweather.com> 
+If you need historical observation data or reanalysis data covering a longer time period, please provide the following information and send an email to <sales@qweather.com>
 
 * Company
 * Contact 
