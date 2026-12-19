@@ -196,9 +196,9 @@ paths:
       tags:
       - Weather
       summary: Daily Forecast
-      x-excerpt: Get up to 10 days of daily weather forecasts for any latitude and longitude worldwide at 1-kilometer resolution.
+      x-excerpt: Get up to 30 days of daily weather forecasts for any latitude and longitude worldwide at 1-kilometer resolution.
       description: |
-       Returns a daily weather forecast for the specified latitude and longitude for up to 10 days, with 1-kilometer resolution and global coverage.
+       Returns a daily weather forecast for the specified latitude and longitude for up to 30 days, with 1-kilometer resolution and global coverage.
 
        The response provides daytime `[07:00, 19:00)` and nighttime `[19:00, 07:00 the following day)` forecasts, including maximum and minimum temperature, weather condition, maximum wind gust, maximum UV index, precipitation amount and probability, mean sea-level pressure, humidity, wind direction and speed, cloud cover, sunrise and sunset, moonrise and moonset, moon phase, and more.
       externalDocs:
@@ -206,7 +206,7 @@ paths:
       parameters:
       - "$ref": "#/components/parameters/latPath"
       - "$ref": "#/components/parameters/lonPath"
-      - "$ref": "#/components/parameters/days10Query"
+      - "$ref": "#/components/parameters/days30Query"
       - "$ref": "#/components/parameters/localtimeQuery"
       - "$ref": "#/components/parameters/langQuery"
       responses:
@@ -226,10 +226,11 @@ paths:
       operationId: getWeatherNowV7
       tags:
       - Weather
-      summary: Weather Now (City-based)
+      summary: Weather Now (City-based) (Deprecated)
+      deprecated: true
       x-excerpt: Get current weather data for cities worldwide.
       description: |-
-        > **Note:** Weather Now (City-based) Web API v7 will be deprecated. Use [Current Weather v1](https://dev.qweather.com/en/docs/api/weather/weather-current/) instead.
+        > **Note:** Weather Now (City-based) Web API v7 is deprecated. Use [Current Weather v1](https://dev.qweather.com/en/docs/api/weather/weather-current/) instead.
 
         Get real-time weather data for 500,000+ cities around the world, including temperature, wind, humidity, pressure, precipitation, visibility, etc.
       externalDocs:
@@ -254,10 +255,11 @@ paths:
       operationId: getWeatherDailyV7
       tags:
       - Weather
-      summary: Daily Forecast (City-based)
+      summary: Daily Forecast (City-based) (Deprecated)
+      deprecated: true
       x-excerpt: Get 3 to 30 days of daily weather forecasts for cities worldwide.
       description: |-
-        > **Note:** Daily Forecast (City-based) Web API v7 will be deprecated. Use [Daily Forecast v1](https://dev.qweather.com/en/docs/api/weather/weather-daily-forecast/) instead.
+        > **Note:** Daily Forecast (City-based) Web API v7 is deprecated. Use [Daily Forecast v1](https://dev.qweather.com/en/docs/api/weather/weather-daily-forecast/) instead.
 
         Get weather daily forecasts for the next 3-30 days for cities around the world.
       externalDocs:
@@ -283,10 +285,11 @@ paths:
       operationId: getWeatherHourlyV7
       tags:
       - Weather
-      summary: Hourly Forecast (City-based)
+      summary: Hourly Forecast (City-based) (Deprecated)
+      deprecated: true
       x-excerpt: Get 24 to 168 hours of hourly weather forecasts for cities worldwide.
       description: |-
-        > **Note:** Hourly Forecast (City-based) Web API v7 will be deprecated. Use [Hourly Forecast v1](https://dev.qweather.com/en/docs/api/weather/weather-hourly-forecast/) instead.
+        > **Note:** Hourly Forecast (City-based) Web API v7 is deprecated. Use [Hourly Forecast v1](https://dev.qweather.com/en/docs/api/weather/weather-hourly-forecast/) instead.
 
         Get hourly weather forecasts for cities around the world for the next 24-168 hours.
       externalDocs:
@@ -1030,8 +1033,9 @@ paths:
       operationId: getHistoricalWeather
       tags:
       - Weather
-      summary: Time Machine for Weather
+      summary: Time Machine for Weather (Deprecated)
       x-excerpt: Get historical weather reanalysis data for the last 10 days.
+      deprecated: true
       description: "Get the last 10 days of weather history data.\n\n> Let's say, today is December 30, you can get historical data from Dec. 20 to Dec. 29.\n\n> QWeather also provides historical reanalysis weather data from 2000 to present. If you need more historical weather data, please provide the following information to <sales@qweather.com>.\n> \n> * Company name\n> * Contact information\n> * City or coordinates\n> * Date range"
       parameters:
       - "$ref": "#/components/parameters/locationIdQuery"
@@ -1523,15 +1527,15 @@ components:
         minimum: 1
         maximum: 240
         default: 24
-    days10Query:
+    days30Query:
       name: days
       in: query
-      description: "Number of forecast days. Value range: `1 - 10`, default: `7`"
+      description: "Number of forecast days. Value range: `1 - 30`, default: `7`"
       required: false
       schema:
         type: integer
         minimum: 1
-        maximum: 10
+        maximum: 30
         default: 7
   schemas:
     getWeatherCurrent:
@@ -1596,7 +1600,7 @@ components:
                 properties:
                   temperatureAvg:
                     type: object
-                    description: Average temperature for the day
+                    description: Average temperature during the forecast period
                     "$ref": "#/components/schemas/valueUnitObject"
               - type: object
                 properties:

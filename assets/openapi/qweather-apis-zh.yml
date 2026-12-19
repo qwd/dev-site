@@ -257,9 +257,9 @@ paths:
       tags:
       - Weather
       summary: 每日天气预报
-      x-excerpt: 获取指定经纬度位置未来最多10天的每日天气预报，分辨率为1公里并覆盖全球。
+      x-excerpt: 获取指定经纬度位置未来最多30天的每日天气预报，分辨率为1公里并覆盖全球。
       description: |
-       获取指定经纬度位置的每日天气预报，最多10天预报，1公里分辨率，覆盖全球任意地点。
+       获取指定经纬度位置的每日天气预报，最多30天预报，1公里分辨率，覆盖全球任意地点。
 
        每日预报提供白天 [07:00, 19:00)、晚间 [19:00, 次日07:00) 的预报数据，包括：最高和最低温度、天气现象、最大阵风、最大紫外线指数、降水量和概率、海平面气压、湿度、风向和风速、云量、日出日落、月升月落和月相等。
       externalDocs:
@@ -267,7 +267,7 @@ paths:
       parameters:
       - "$ref": "#/components/parameters/latPath"
       - "$ref": "#/components/parameters/lonPath"
-      - "$ref": "#/components/parameters/days10Query"
+      - "$ref": "#/components/parameters/days30Query"
       - "$ref": "#/components/parameters/localtimeQuery"
       - "$ref": "#/components/parameters/langQuery"
       responses:
@@ -287,10 +287,11 @@ paths:
       operationId: getWeatherNowV7
       tags:
       - Weather
-      summary: 城市实时天气
+      summary: 城市实时天气（弃用）
+      deprecated: true
       x-excerpt: 获取全球城市的实时天气数据。
       description: |
-       > **注意：** WebAPI v7版本的城市实时天气即将弃用，请使用[实时天气 v1](https://dev.qweather.com/docs/api/weather/weather-current/)代替。
+       > **注意：** WebAPI v7版本的城市实时天气已弃用，请使用[实时天气 v1](https://dev.qweather.com/docs/api/weather/weather-current/)代替。
 
        获取中国3000+市县区和海外50万个城市实时天气数据，包括实时温度、体感温度、风力风向、相对湿度、大气压强、降水量、能见度、露点温度、云量等。
       externalDocs:
@@ -315,10 +316,11 @@ paths:
       operationId: getWeatherDailyV7
       tags:
       - Weather
-      summary: 城市每日预报
+      summary: 城市每日预报（弃用）
+      deprecated: true
       x-excerpt: 获取全球城市未来3至30天的每日天气预报。
       description: |
-       > **注意：** WebAPI v7版本的城市天气预报即将弃用，请使用[每日天气预报 v1](https://dev.qweather.com/docs/api/weather/weather-daily-forecast/)代替。
+       > **注意：** WebAPI v7版本的城市天气预报已弃用，请使用[每日天气预报 v1](https://dev.qweather.com/docs/api/weather/weather-daily-forecast/)代替。
 
        每日天气预报API，提供全球城市未来3-30天天气预报，包括：日出日落、月升月落、最高最低温度、天气白天和夜间状况、风力、风速、风向、相对湿度、站点气压、降水量、露点温度、紫外线强度、能见度等。
       externalDocs:
@@ -344,10 +346,11 @@ paths:
       operationId: getWeatherHourlyV7
       tags:
       - Weather
-      summary: 城市小时预报
+      summary: 城市小时预报（弃用）
+      deprecated: true
       x-excerpt: 获取全球城市未来24至168小时的逐小时天气预报。
       description: |
-       > **注意：** WebAPI v7版本的城市天气预报即将弃用，请使用[小时天气预报 v1](https://dev.qweather.com/docs/api/weather/weather-hourly-forecast/)代替。
+       > **注意：** WebAPI v7版本的城市天气预报已弃用，请使用[小时天气预报 v1](https://dev.qweather.com/docs/api/weather/weather-hourly-forecast/)代替。
 
        逐小时天气预报API，提供全球城市未来24-168小时逐小时天气预报，包括：温度、天气状况、风力、风速、风向、相对湿度、站点气压、降水概率、露点温度、云量。
       externalDocs:
@@ -1037,8 +1040,9 @@ paths:
       operationId: getHistoricalWeather
       tags:
       - Weather
-      summary: 天气时光机
+      summary: 天气时光机（已弃用）
       x-excerpt: 获取最近10天的天气历史再分析数据。
+      deprecated: true
       description: "获取最近10天的天气历史再分析数据。\n\n> 例如今天是12月30日，最多可获取12月20日至12月29日的天气历史数据。\n\n> 和风天气额外提供了2000年至今的历史再分析气象数据，通过数据文件的形式发送，如需要长时间的历史气象数据数据，请提供下列信息，发送邮件至sales@qweather.com，我们将有专人与你联系:\n> \n> * 企业名称\n> * 联系方式\n> * 所需要的城市或坐标\n> * 所需要的时间范围"
       externalDocs:
         url: https://dev.qweather.com/docs/api/time-machine/time-machine-weather/
@@ -1525,15 +1529,15 @@ components:
         minimum: 1
         maximum: 240
         default: 24
-    days10Query:
+    days30Query:
       name: days
       in: query
-      description: 预报天数，支持 `1-10` 天，默认返回 `7` 天
+      description: 预报天数，支持 `1-30` 天，默认返回 `7` 天
       required: false
       schema:
         type: integer
         minimum: 1
-        maximum: 10
+        maximum: 30
         default: 7
   schemas:
     getWeatherCurrent:
@@ -1752,7 +1756,7 @@ components:
                 properties:
                   temperatureAvg:
                     type: object
-                    description: 当日平均温度
+                    description: 预报时段的平均温度
                     "$ref": "#/components/schemas/valueUnitObject"
               - type: object
                 properties:
