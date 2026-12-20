@@ -17,7 +17,7 @@
 git clone https://github.com/qwd/dev-site.git
 ```
 
-2.安装 [Node.js 22+](https://nodejs.org/en/download) 和 `.hugo-version` 中指定的 Hugo Extended。
+2.安装 [Node.js](https://nodejs.org/en/download) 和 [Hugo](https://gohugo.io/installation/)，推荐使用最新的稳定版本。
 
 3.安装依赖并启动本地服务：
 
@@ -34,8 +34,6 @@ npm start
 版权所有 © 和风天气
 
 代码遵循 [MIT](https://github.com/qwd/docs/blob/master/LICENSE)，内容遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)
-
-
 
 # QWeather Developers website
 
@@ -56,7 +54,7 @@ You are welcome to help us improve the quality of this documentation. Please edi
 git clone https://github.com/qwd/dev-site.git
 ```
 
-2.Install [Node.js 22+](https://nodejs.org/en/download) and the Hugo Extended version specified in `.hugo-version`.
+2.Installing [Node.js](https://nodejs.org/en/download) and [Hugo](https://gohugo.io/installation/). The latest stable version is recommended.
 
 3.Install dependencies and start the local development server:
 
