@@ -22,15 +22,14 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '26'
           cache: npm
       - name: Install Node dependencies
         run: npm ci
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.163.3'
-          extended: true
+          hugo-version: '0.172.4'
       - name: Build with Hugo
         run: npm run build
       - name: Upload pages artifact
