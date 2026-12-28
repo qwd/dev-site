@@ -1,99 +1,49 @@
 ---
 title: 多语言
-description: 和风天气支持30+种主流语言及所在地区的官方语言，查看如何使用多语言查询数据。
+description: 了解和风天气支持的语言和本地化代码，以及如何用这些代码查询数据。
 aliases:
 - "/docs/start/language/"
 translationKey: res-lang
 ---
 
-和风天气支持30+种主流语言以及所在国家或地区的官方语言。
+和风天气支持多种语言。开发者可以传递 [BCP 47](https://www.rfc-editor.org/rfc/rfc5646.html) 和 [IANA 语言子标签注册表](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) 支持的语言代码，不区分大小写，必须使用短横线 `-` 作为连接符。
 
 ## 默认语言 {#default-language}
 
-多语言是可选项，默认值是所在国家或地区的官方语言，如不存在官方语言或有多种官方语言，我们将选择其中最为流行或使用人数较高的语言，例如：
-
-- 纽约：英语
-- 蒙特利尔：英语
-- 班加罗尔：印地语
+多语言是可选项，默认值是所在国家或地区的官方语言，如不存在官方语言或有多种官方语言，我们将选择其中最为流行或使用人数较高的语言。
 
 ## 回退顺序 {#fallback-order}
 
-如果一些数据无法响应你的语言设置时，将按照下列规则回退到下一个所支持的语言：
+并非所有数据支持全部多语言设置，如果一些数据无法响应你的语言设置时，将按照下列规则回退到下一个所支持的语言：
 
-**没有设置**多语言时，将使用默认语言，顺序是：
+**没有设置**多语言时，回退顺序是：
 
-```
-官方语言 > 英语
-```
+```text
+1. 官方语言
 
-**设置**了一个指定语言时，顺序是：
-
-```
-指定语言 > 官方语言 > 英语
+2. 英语
 ```
 
-## 例外 {#exception}
+**设置**了一个指定语言时，回退顺序是：
 
-大部分数据支持多语言和官方语言，但是一些数据可能不支持所有的语言选项，请参考下列表格查看哪些数据无法完全支持多语言。
+```text
+1. 指定语言
 
-| 数据  | 可用语言 |
-| --- | --- |
-| [天气指数](/docs/api/indices/) | 中文，英文 |
-| [分钟降水](/docs/api/minutely/minutely-precipitation/) | 中文，英文 |
+2. 指定语言的基础语言
 
+3. 官方语言
 
-## 多语言代码 {#language-code}
-
-你可以使用查询参数`lang`设置数据的语言，以下是在API或SDK中的多语言代码。
-
-| 语言名称  | API 代码        | iOS Lang  | Android Lang |
-| ---------- | -------------|-------------- | -------- |
-| 简体中文    | zh-hans、zh   | ZH_HANS      | ZH_HANS  |
-| 繁体中文    | zh-hant       | ZH_HANT      | ZH_HANT  |
-| 英文       | en            | EN           | EN    |
-| 德语       | de            | DE           | DE    |
-| 西班牙语    | es            | ES           | ES   |
-| 法语       | fr            | FR           | FR    |
-| 意大利语    | it            | IT           | IT    |
-| 日语       | ja            | JA           | JA    |
-| 韩语       | ko            | KO           | KO    |
-| 俄语       | ru            | RU           | RU    |
-| 印地语     | hi            | HI           | HI    |
-| 泰语       | th            | TH           | TH     |
-| 阿拉伯语   | ar            | AR           | AR       |
-| 葡萄牙语   | pt            | PT           | PT       |
-| 孟加拉语   | bn            | BN           | BN       |
-| 马来语     | ms            | MS           | MS       |
-| 荷兰语     | nl            | NL           | NL       |
-| 希腊语     | el            | EL           | EL       |
-| 拉丁语     | la            | LA           | LA       |
-| 瑞典语     | sv            | SV           | SV       |
-| 印尼语     | id            | ID           | ID       |
-| 波兰语     | pl            | PL           | PL       |
-| 土耳其语   | tr            | TR           | TR       |
-| 捷克语     | cs            | CS           | CS       |
-| 爱沙尼亚语  | et            | ET          | ET       |
-| 越南语     | vi            | VI           | VI       |
-| 菲律宾语   | fil           | FIL          | FIL     |
-| 芬兰语     | fi            | FI           | FI       |
-| 希伯来语   | he            | HE           | HE       |
-| 冰岛语     | is            | IS           | IS       |
-| 挪威语     | nb            | NB           | NB       |
-
-
-## 示例代码：
-
-Swift
-```swift
-let _ = Lang.ZH_HANS
+4. 英语
 ```
 
-Objective-C
-```objc
-Lang lang = LangZH_HANS; 
-```
+## 混合的语言 {#mixed-language-responses}
 
-Java
-```java
-Lang lang = Lang.ZH_HANS; 
-```
+同一次响应可能包含多种语言。API 会按请求语言本地化有译文的字段，但人工撰写的内容或自然语言描述的内容可能会以原文返回。
+
+例如，查询纽约的天气预警并指定 `lang=zh-hans` 时，预警事件名称可以显示为简体中文，而发布机构撰写的预警详情仍为英语。
+
+## 支持的语言 {#supported-language}
+
+以下是和风天气支持的语言和本地化选项，适用于大部分标准字段。API 也可能返回列表之外的语言，比如当地语言的预警信息或城市名称。
+
+{{< language-table >}}

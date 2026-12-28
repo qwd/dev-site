@@ -1,0 +1,1020 @@
+languages:
+  - code: ar
+    default_locale: ar
+    en: "Arabic"
+    zh: "阿拉伯语"
+    variants:
+      - code: ar-ae
+        en: "Arabic (United Arab Emirates)"
+        zh: "阿拉伯语（阿拉伯联合酋长国）"
+      - code: ar-bh
+        en: "Arabic (Bahrain)"
+        zh: "阿拉伯语（巴林）"
+      - code: ar-dj
+        en: "Arabic (Djibouti)"
+        zh: "阿拉伯语（吉布提）"
+      - code: ar-dz
+        en: "Arabic (Algeria)"
+        zh: "阿拉伯语（阿尔及利亚）"
+      - code: ar-eg
+        en: "Arabic (Egypt)"
+        zh: "阿拉伯语（埃及）"
+      - code: ar-er
+        en: "Arabic (Eritrea)"
+        zh: "阿拉伯语（厄立特里亚）"
+      - code: ar-il
+        en: "Arabic (Israel)"
+        zh: "阿拉伯语（以色列）"
+      - code: ar-iq
+        en: "Arabic (Iraq)"
+        zh: "阿拉伯语（伊拉克）"
+      - code: ar-jo
+        en: "Arabic (Jordan)"
+        zh: "阿拉伯语（约旦）"
+      - code: ar-km
+        en: "Arabic (Comoros)"
+        zh: "阿拉伯语（科摩罗）"
+      - code: ar-kw
+        en: "Arabic (Kuwait)"
+        zh: "阿拉伯语（科威特）"
+      - code: ar-lb
+        en: "Arabic (Lebanon)"
+        zh: "阿拉伯语（黎巴嫩）"
+      - code: ar-ly
+        en: "Arabic (Libya)"
+        zh: "阿拉伯语（利比亚）"
+      - code: ar-ma
+        en: "Arabic (Morocco)"
+        zh: "阿拉伯语（摩洛哥）"
+      - code: ar-mr
+        en: "Arabic (Mauritania)"
+        zh: "阿拉伯语（毛里塔尼亚）"
+      - code: ar-om
+        en: "Arabic (Oman)"
+        zh: "阿拉伯语（阿曼）"
+      - code: ar-qa
+        en: "Arabic (Qatar)"
+        zh: "阿拉伯语（卡塔尔）"
+      - code: ar-sa
+        en: "Arabic (Saudi Arabia)"
+        zh: "阿拉伯语（沙特阿拉伯）"
+      - code: ar-sd
+        en: "Arabic (Sudan)"
+        zh: "阿拉伯语（苏丹）"
+      - code: ar-so
+        en: "Arabic (Somalia)"
+        zh: "阿拉伯语（索马里）"
+      - code: ar-ss
+        en: "Arabic (South Sudan)"
+        zh: "阿拉伯语（南苏丹）"
+      - code: ar-sy
+        en: "Arabic (Syria)"
+        zh: "阿拉伯语（叙利亚）"
+      - code: ar-td
+        en: "Arabic (Chad)"
+        zh: "阿拉伯语（乍得）"
+      - code: ar-tn
+        en: "Arabic (Tunisia)"
+        zh: "阿拉伯语（突尼斯）"
+      - code: ar-ye
+        en: "Arabic (Yemen)"
+        zh: "阿拉伯语（也门）"
+  - code: az
+    default_locale: az-latn-az
+    en: "Azerbaijani"
+    zh: "阿塞拜疆语"
+    variants:
+      - code: az-latn
+        en: "Azerbaijani (Latin)"
+        zh: "阿塞拜疆语（拉丁文）"
+      - code: az-latn-az
+        en: "Azerbaijani (Latin, Azerbaijan)"
+        zh: "阿塞拜疆语（拉丁文，阿塞拜疆）"
+  - code: be
+    default_locale: be-by
+    en: "Belarusian"
+    zh: "白俄罗斯语"
+    variants:
+      - code: be-by
+        en: "Belarusian (Belarus)"
+        zh: "白俄罗斯语（白俄罗斯）"
+  - code: bg
+    default_locale: bg-bg
+    en: "Bulgarian"
+    zh: "保加利亚语"
+    variants:
+      - code: bg-bg
+        en: "Bulgarian (Bulgaria)"
+        zh: "保加利亚语（保加利亚）"
+  - code: bn
+    default_locale: bn-bd
+    en: "Bangla"
+    zh: "孟加拉语"
+    variants:
+      - code: bn-bd
+        en: "Bangla (Bangladesh)"
+        zh: "孟加拉语（孟加拉国）"
+      - code: bn-in
+        en: "Bangla (India)"
+        zh: "孟加拉语（印度）"
+  - code: bs
+    default_locale: bs-ba
+    en: "Bosnian"
+    zh: "波斯尼亚语"
+    variants:
+      - code: bs-ba
+        en: "Bosnian (Bosnia & Herzegovina)"
+        zh: "波斯尼亚语（波斯尼亚和黑塞哥维那）"
+      - code: bs-cyrl
+        en: "Bosnian (Cyrillic)"
+        zh: "波斯尼亚语（西里尔文）"
+      - code: bs-cyrl-ba
+        en: "Bosnian (Cyrillic, Bosnia & Herzegovina)"
+        zh: "波斯尼亚语（西里尔文，波斯尼亚和黑塞哥维那）"
+      - code: bs-latn
+        en: "Bosnian (Latin)"
+        zh: "波斯尼亚语（拉丁文）"
+      - code: bs-latn-ba
+        en: "Bosnian (Latin, Bosnia & Herzegovina)"
+        zh: "波斯尼亚语（拉丁文，波斯尼亚和黑塞哥维那）"
+  - code: ca
+    default_locale: ca-es
+    en: "Catalan"
+    zh: "加泰罗尼亚语"
+    variants:
+      - code: ca-ad
+        en: "Catalan (Andorra)"
+        zh: "加泰罗尼亚语（安道尔）"
+      - code: ca-es
+        en: "Catalan (Spain)"
+        zh: "加泰罗尼亚语（西班牙）"
+      - code: ca-es-valencia
+        en: "Catalan (Spain, Valencian)"
+        zh: "加泰罗尼亚语（西班牙，巴伦西亚文）"
+      - code: ca-fr
+        en: "Catalan (France)"
+        zh: "加泰罗尼亚语（法国）"
+      - code: ca-it
+        en: "Catalan (Italy)"
+        zh: "加泰罗尼亚语（意大利）"
+  - code: cs
+    default_locale: cs-cz
+    en: "Czech"
+    zh: "捷克语"
+    variants:
+      - code: cs-cz
+        en: "Czech (Czechia)"
+        zh: "捷克语（捷克）"
+  - code: da
+    default_locale: da-dk
+    en: "Danish"
+    zh: "丹麦语"
+    variants:
+      - code: da-dk
+        en: "Danish (Denmark)"
+        zh: "丹麦语（丹麦）"
+      - code: da-gl
+        en: "Danish (Greenland)"
+        zh: "丹麦语（格陵兰）"
+  - code: de
+    default_locale: de-de
+    en: "German"
+    zh: "德语"
+    variants:
+      - code: de-at
+        en: "German (Austria)"
+        zh: "德语（奥地利）"
+      - code: de-be
+        en: "German (Belgium)"
+        zh: "德语（比利时）"
+      - code: de-ch
+        en: "German (Switzerland)"
+        zh: "德语（瑞士）"
+      - code: de-de
+        en: "German (Germany)"
+        zh: "德语（德国）"
+      - code: de-it
+        en: "German (Italy)"
+        zh: "德语（意大利）"
+      - code: de-li
+        en: "German (Liechtenstein)"
+        zh: "德语（列支敦士登）"
+      - code: de-lu
+        en: "German (Luxembourg)"
+        zh: "德语（卢森堡）"
+  - code: el
+    default_locale: el-gr
+    en: "Greek"
+    zh: "希腊语"
+    variants:
+      - code: el-cy
+        en: "Greek (Cyprus)"
+        zh: "希腊语（塞浦路斯）"
+      - code: el-gr
+        en: "Greek (Greece)"
+        zh: "希腊语（希腊）"
+  - code: en
+    default_locale: en-us
+    en: "English"
+    zh: "英语"
+    variants:
+      - code: en-au
+        en: "English (Australia)"
+        zh: "英语（澳大利亚）"
+      - code: en-ca
+        en: "English (Canada)"
+        zh: "英语（加拿大）"
+      - code: en-gb
+        en: "English (United Kingdom)"
+        zh: "英语（英国）"
+      - code: en-nz
+        en: "English (New Zealand)"
+        zh: "英语（新西兰）"
+      - code: en-us
+        en: "English (United States)"
+        zh: "英语（美国）"
+  - code: es
+    default_locale: es-es
+    en: "Spanish"
+    zh: "西班牙语"
+    variants:
+      - code: es-ar
+        en: "Spanish (Argentina)"
+        zh: "西班牙语（阿根廷）"
+      - code: es-bo
+        en: "Spanish (Bolivia)"
+        zh: "西班牙语（玻利维亚）"
+      - code: es-br
+        en: "Spanish (Brazil)"
+        zh: "西班牙语（巴西）"
+      - code: es-bz
+        en: "Spanish (Belize)"
+        zh: "西班牙语（伯利兹）"
+      - code: es-cl
+        en: "Spanish (Chile)"
+        zh: "西班牙语（智利）"
+      - code: es-co
+        en: "Spanish (Colombia)"
+        zh: "西班牙语（哥伦比亚）"
+      - code: es-cr
+        en: "Spanish (Costa Rica)"
+        zh: "西班牙语（哥斯达黎加）"
+      - code: es-cu
+        en: "Spanish (Cuba)"
+        zh: "西班牙语（古巴）"
+      - code: es-do
+        en: "Spanish (Dominican Republic)"
+        zh: "西班牙语（多米尼加共和国）"
+      - code: es-ec
+        en: "Spanish (Ecuador)"
+        zh: "西班牙语（厄瓜多尔）"
+      - code: es-es
+        en: "Spanish (Spain)"
+        zh: "西班牙语（西班牙）"
+      - code: es-gq
+        en: "Spanish (Equatorial Guinea)"
+        zh: "西班牙语（赤道几内亚）"
+      - code: es-gt
+        en: "Spanish (Guatemala)"
+        zh: "西班牙语（危地马拉）"
+      - code: es-hn
+        en: "Spanish (Honduras)"
+        zh: "西班牙语（洪都拉斯）"
+      - code: es-ic
+        en: "Spanish (Canary Islands)"
+        zh: "西班牙语（加纳利群岛）"
+      - code: es-mx
+        en: "Spanish (Mexico)"
+        zh: "西班牙语（墨西哥）"
+      - code: es-ni
+        en: "Spanish (Nicaragua)"
+        zh: "西班牙语（尼加拉瓜）"
+      - code: es-pa
+        en: "Spanish (Panama)"
+        zh: "西班牙语（巴拿马）"
+      - code: es-pe
+        en: "Spanish (Peru)"
+        zh: "西班牙语（秘鲁）"
+      - code: es-ph
+        en: "Spanish (Philippines)"
+        zh: "西班牙语（菲律宾）"
+      - code: es-pr
+        en: "Spanish (Puerto Rico)"
+        zh: "西班牙语（波多黎各）"
+      - code: es-py
+        en: "Spanish (Paraguay)"
+        zh: "西班牙语（巴拉圭）"
+      - code: es-sv
+        en: "Spanish (El Salvador)"
+        zh: "西班牙语（萨尔瓦多）"
+      - code: es-us
+        en: "Spanish (United States)"
+        zh: "西班牙语（美国）"
+      - code: es-uy
+        en: "Spanish (Uruguay)"
+        zh: "西班牙语（乌拉圭）"
+      - code: es-ve
+        en: "Spanish (Venezuela)"
+        zh: "西班牙语（委内瑞拉）"
+  - code: et
+    default_locale: et-ee
+    en: "Estonian"
+    zh: "爱沙尼亚语"
+    variants:
+      - code: et-ee
+        en: "Estonian (Estonia)"
+        zh: "爱沙尼亚语（爱沙尼亚）"
+  - code: fa
+    default_locale: fa-ir
+    en: "Persian"
+    zh: "波斯语"
+    variants:
+      - code: fa-af
+        en: "Persian (Afghanistan)"
+        zh: "波斯语（阿富汗）"
+      - code: fa-ir
+        en: "Persian (Iran)"
+        zh: "波斯语（伊朗）"
+  - code: fi
+    default_locale: fi-fi
+    en: "Finnish"
+    zh: "芬兰语"
+    variants:
+      - code: fi-fi
+        en: "Finnish (Finland)"
+        zh: "芬兰语（芬兰）"
+  - code: fil
+    default_locale: fil-ph
+    en: "Filipino"
+    zh: "菲律宾语"
+    variants:
+      - code: fil-ph
+        en: "Filipino (Philippines)"
+        zh: "菲律宾语（菲律宾）"
+  - code: fr
+    default_locale: fr-fr
+    en: "French"
+    zh: "法语"
+    variants:
+      - code: fr-be
+        en: "French (Belgium)"
+        zh: "法语（比利时）"
+      - code: fr-bf
+        en: "French (Burkina Faso)"
+        zh: "法语（布基纳法索）"
+      - code: fr-bi
+        en: "French (Burundi)"
+        zh: "法语（布隆迪）"
+      - code: fr-bj
+        en: "French (Benin)"
+        zh: "法语（贝宁）"
+      - code: fr-bl
+        en: "French (St. Barthélemy)"
+        zh: "法语（圣巴泰勒米）"
+      - code: fr-ca
+        en: "French (Canada)"
+        zh: "法语（加拿大）"
+      - code: fr-cd
+        en: "French (Congo - Kinshasa)"
+        zh: "法语（刚果［金］）"
+      - code: fr-cf
+        en: "French (Central African Republic)"
+        zh: "法语（中非共和国）"
+      - code: fr-cg
+        en: "French (Congo - Brazzaville)"
+        zh: "法语（刚果［布］）"
+      - code: fr-ch
+        en: "French (Switzerland)"
+        zh: "法语（瑞士）"
+      - code: fr-ci
+        en: "French (Côte d’Ivoire)"
+        zh: "法语（科特迪瓦）"
+      - code: fr-cm
+        en: "French (Cameroon)"
+        zh: "法语（喀麦隆）"
+      - code: fr-dj
+        en: "French (Djibouti)"
+        zh: "法语（吉布提）"
+      - code: fr-dz
+        en: "French (Algeria)"
+        zh: "法语（阿尔及利亚）"
+      - code: fr-fr
+        en: "French (France)"
+        zh: "法语（法国）"
+      - code: fr-ga
+        en: "French (Gabon)"
+        zh: "法语（加蓬）"
+      - code: fr-gf
+        en: "French (French Guiana)"
+        zh: "法语（法属圭亚那）"
+      - code: fr-gn
+        en: "French (Guinea)"
+        zh: "法语（几内亚）"
+      - code: fr-gp
+        en: "French (Guadeloupe)"
+        zh: "法语（瓜德罗普）"
+      - code: fr-gq
+        en: "French (Equatorial Guinea)"
+        zh: "法语（赤道几内亚）"
+      - code: fr-ht
+        en: "French (Haiti)"
+        zh: "法语（海地）"
+      - code: fr-km
+        en: "French (Comoros)"
+        zh: "法语（科摩罗）"
+      - code: fr-lu
+        en: "French (Luxembourg)"
+        zh: "法语（卢森堡）"
+      - code: fr-ma
+        en: "French (Morocco)"
+        zh: "法语（摩洛哥）"
+      - code: fr-mc
+        en: "French (Monaco)"
+        zh: "法语（摩纳哥）"
+      - code: fr-mf
+        en: "French (St. Martin)"
+        zh: "法语（法属圣马丁）"
+      - code: fr-mg
+        en: "French (Madagascar)"
+        zh: "法语（马达加斯加）"
+      - code: fr-ml
+        en: "French (Mali)"
+        zh: "法语（马里）"
+      - code: fr-mq
+        en: "French (Martinique)"
+        zh: "法语（马提尼克）"
+      - code: fr-mr
+        en: "French (Mauritania)"
+        zh: "法语（毛里塔尼亚）"
+      - code: fr-mu
+        en: "French (Mauritius)"
+        zh: "法语（毛里求斯）"
+      - code: fr-nc
+        en: "French (New Caledonia)"
+        zh: "法语（新喀里多尼亚）"
+      - code: fr-ne
+        en: "French (Niger)"
+        zh: "法语（尼日尔）"
+      - code: fr-pf
+        en: "French (French Polynesia)"
+        zh: "法语（法属波利尼西亚）"
+      - code: fr-pm
+        en: "French (St. Pierre & Miquelon)"
+        zh: "法语（圣皮埃尔和密克隆群岛）"
+      - code: fr-re
+        en: "French (Réunion)"
+        zh: "法语（留尼汪）"
+      - code: fr-rw
+        en: "French (Rwanda)"
+        zh: "法语（卢旺达）"
+      - code: fr-sc
+        en: "French (Seychelles)"
+        zh: "法语（塞舌尔）"
+      - code: fr-sn
+        en: "French (Senegal)"
+        zh: "法语（塞内加尔）"
+      - code: fr-sy
+        en: "French (Syria)"
+        zh: "法语（叙利亚）"
+      - code: fr-td
+        en: "French (Chad)"
+        zh: "法语（乍得）"
+      - code: fr-tg
+        en: "French (Togo)"
+        zh: "法语（多哥）"
+      - code: fr-tn
+        en: "French (Tunisia)"
+        zh: "法语（突尼斯）"
+      - code: fr-vu
+        en: "French (Vanuatu)"
+        zh: "法语（瓦努阿图）"
+      - code: fr-wf
+        en: "French (Wallis & Futuna)"
+        zh: "法语（瓦利斯和富图纳）"
+  - code: ga
+    default_locale: ga-ie
+    en: "Irish"
+    zh: "爱尔兰语"
+    variants:
+      - code: ga-gb
+        en: "Irish (United Kingdom)"
+        zh: "爱尔兰语（英国）"
+      - code: ga-ie
+        en: "Irish (Ireland)"
+        zh: "爱尔兰语（爱尔兰）"
+  - code: gu
+    default_locale: gu-in
+    en: "Gujarati"
+    zh: "古吉拉特语"
+    variants:
+      - code: gu-in
+        en: "Gujarati (India)"
+        zh: "古吉拉特语（印度）"
+  - code: he
+    default_locale: he-il
+    en: "Hebrew"
+    zh: "希伯来语"
+    variants:
+      - code: he-il
+        en: "Hebrew (Israel)"
+        zh: "希伯来语（以色列）"
+  - code: hi
+    default_locale: hi-in
+    en: "Hindi"
+    zh: "印地语"
+    variants:
+      - code: hi-in
+        en: "Hindi (India)"
+        zh: "印地语（印度）"
+  - code: hr
+    default_locale: hr-hr
+    en: "Croatian"
+    zh: "克罗地亚语"
+    variants:
+      - code: hr-ba
+        en: "Croatian (Bosnia & Herzegovina)"
+        zh: "克罗地亚语（波斯尼亚和黑塞哥维那）"
+      - code: hr-hr
+        en: "Croatian (Croatia)"
+        zh: "克罗地亚语（克罗地亚）"
+  - code: hu
+    default_locale: hu-hu
+    en: "Hungarian"
+    zh: "匈牙利语"
+    variants:
+      - code: hu-hu
+        en: "Hungarian (Hungary)"
+        zh: "匈牙利语（匈牙利）"
+  - code: id
+    default_locale: id-id
+    en: "Indonesian"
+    zh: "印度尼西亚语"
+    variants:
+      - code: id-id
+        en: "Indonesian (Indonesia)"
+        zh: "印度尼西亚语（印度尼西亚）"
+  - code: is
+    default_locale: is-is
+    en: "Icelandic"
+    zh: "冰岛语"
+    variants:
+      - code: is-is
+        en: "Icelandic (Iceland)"
+        zh: "冰岛语（冰岛）"
+  - code: it
+    default_locale: it-it
+    en: "Italian"
+    zh: "意大利语"
+    variants:
+      - code: it-ch
+        en: "Italian (Switzerland)"
+        zh: "意大利语（瑞士）"
+      - code: it-it
+        en: "Italian (Italy)"
+        zh: "意大利语（意大利）"
+      - code: it-sm
+        en: "Italian (San Marino)"
+        zh: "意大利语（圣马力诺）"
+      - code: it-va
+        en: "Italian (Vatican City)"
+        zh: "意大利语（梵蒂冈）"
+  - code: ja
+    default_locale: ja-jp
+    en: "Japanese"
+    zh: "日语"
+    variants:
+      - code: ja-jp
+        en: "Japanese (Japan)"
+        zh: "日语（日本）"
+  - code: kk
+    default_locale: kk-kz
+    en: "Kazakh"
+    zh: "哈萨克语"
+    variants:
+      - code: kk-cyrl
+        en: "Kazakh (Cyrillic)"
+        zh: "哈萨克语（西里尔文）"
+      - code: kk-kz
+        en: "Kazakh (Kazakhstan)"
+        zh: "哈萨克语（哈萨克斯坦）"
+  - code: ko
+    default_locale: ko-kr
+    en: "Korean"
+    zh: "韩语"
+    variants:
+      - code: ko-cn
+        en: "Korean (China)"
+        zh: "韩语（中国）"
+      - code: ko-kp
+        en: "Korean (North Korea)"
+        zh: "韩语（朝鲜）"
+      - code: ko-kr
+        en: "Korean (South Korea)"
+        zh: "韩语（韩国）"
+  - code: la
+    default_locale: la-va
+    en: "Latin"
+    zh: "拉丁语"
+    variants:
+      - code: la-va
+        en: "Latin (Vatican City)"
+        zh: "拉丁语（梵蒂冈）"
+  - code: lt
+    default_locale: lt-lt
+    en: "Lithuanian"
+    zh: "立陶宛语"
+    variants:
+      - code: lt-lt
+        en: "Lithuanian (Lithuania)"
+        zh: "立陶宛语（立陶宛）"
+  - code: lv
+    default_locale: lv-lv
+    en: "Latvian"
+    zh: "拉脱维亚语"
+    variants:
+      - code: lv-lv
+        en: "Latvian (Latvia)"
+        zh: "拉脱维亚语（拉脱维亚）"
+  - code: mk
+    default_locale: mk-mk
+    en: "Macedonian"
+    zh: "马其顿语"
+    variants:
+      - code: mk-mk
+        en: "Macedonian (North Macedonia)"
+        zh: "马其顿语（北马其顿）"
+  - code: ms
+    default_locale: ms-my
+    en: "Malay"
+    zh: "马来语"
+    variants:
+      - code: ms-bn
+        en: "Malay (Brunei)"
+        zh: "马来语（文莱）"
+      - code: ms-id
+        en: "Malay (Indonesia)"
+        zh: "马来语（印度尼西亚）"
+      - code: ms-my
+        en: "Malay (Malaysia)"
+        zh: "马来语（马来西亚）"
+      - code: ms-sg
+        en: "Malay (Singapore)"
+        zh: "马来语（新加坡）"
+  - code: mt
+    default_locale: mt-mt
+    en: "Maltese"
+    zh: "马耳他语"
+    variants:
+      - code: mt-mt
+        en: "Maltese (Malta)"
+        zh: "马耳他语（马耳他）"
+  - code: nb
+    default_locale: nb-no
+    en: "Norwegian Bokmål"
+    zh: "书面挪威语"
+    variants:
+      - code: nb-no
+        en: "Norwegian Bokmål (Norway)"
+        zh: "书面挪威语（挪威）"
+      - code: nb-sj
+        en: "Norwegian Bokmål (Svalbard & Jan Mayen)"
+        zh: "书面挪威语（斯瓦尔巴和扬马延）"
+  - code: nl
+    default_locale: nl-nl
+    en: "Dutch"
+    zh: "荷兰语"
+    variants:
+      - code: nl-aw
+        en: "Dutch (Aruba)"
+        zh: "荷兰语（阿鲁巴）"
+      - code: nl-be
+        en: "Dutch (Belgium)"
+        zh: "荷兰语（比利时）"
+      - code: nl-bq
+        en: "Dutch (Caribbean Netherlands)"
+        zh: "荷兰语（荷属加勒比区）"
+      - code: nl-cw
+        en: "Dutch (Curaçao)"
+        zh: "荷兰语（库拉索）"
+      - code: nl-nl
+        en: "Dutch (Netherlands)"
+        zh: "荷兰语（荷兰）"
+      - code: nl-sr
+        en: "Dutch (Suriname)"
+        zh: "荷兰语（苏里南）"
+      - code: nl-sx
+        en: "Dutch (Sint Maarten)"
+        zh: "荷兰语（荷属圣马丁）"
+  - code: nn
+    default_locale: nn-no
+    en: "Norwegian Nynorsk"
+    zh: "新挪威语"
+    variants:
+      - code: nn-no
+        en: "Norwegian Nynorsk (Norway)"
+        zh: "新挪威语（挪威）"
+  - code: pl
+    default_locale: pl-pl
+    en: "Polish"
+    zh: "波兰语"
+    variants:
+      - code: pl-pl
+        en: "Polish (Poland)"
+        zh: "波兰语（波兰）"
+  - code: pt
+    default_locale: pt-br
+    en: "Portuguese"
+    zh: "葡萄牙语"
+    variants:
+      - code: pt-ao
+        en: "Portuguese (Angola)"
+        zh: "葡萄牙语（安哥拉）"
+      - code: pt-br
+        en: "Portuguese (Brazil)"
+        zh: "葡萄牙语（巴西）"
+      - code: pt-ch
+        en: "Portuguese (Switzerland)"
+        zh: "葡萄牙语（瑞士）"
+      - code: pt-cv
+        en: "Portuguese (Cape Verde)"
+        zh: "葡萄牙语（佛得角）"
+      - code: pt-gq
+        en: "Portuguese (Equatorial Guinea)"
+        zh: "葡萄牙语（赤道几内亚）"
+      - code: pt-gw
+        en: "Portuguese (Guinea-Bissau)"
+        zh: "葡萄牙语（几内亚比绍）"
+      - code: pt-lu
+        en: "Portuguese (Luxembourg)"
+        zh: "葡萄牙语（卢森堡）"
+      - code: pt-mz
+        en: "Portuguese (Mozambique)"
+        zh: "葡萄牙语（莫桑比克）"
+      - code: pt-pt
+        en: "Portuguese (Portugal)"
+        zh: "葡萄牙语（葡萄牙）"
+      - code: pt-st
+        en: "Portuguese (São Tomé & Príncipe)"
+        zh: "葡萄牙语（圣多美和普林西比）"
+      - code: pt-tl
+        en: "Portuguese (Timor-Leste)"
+        zh: "葡萄牙语（东帝汶）"
+  - code: ro
+    default_locale: ro-ro
+    en: "Romanian"
+    zh: "罗马尼亚语"
+    variants:
+      - code: ro-md
+        en: "Romanian (Moldova)"
+        zh: "罗马尼亚语（摩尔多瓦）"
+      - code: ro-ro
+        en: "Romanian (Romania)"
+        zh: "罗马尼亚语（罗马尼亚）"
+  - code: ru
+    default_locale: ru-ru
+    en: "Russian"
+    zh: "俄语"
+    variants:
+      - code: ru-by
+        en: "Russian (Belarus)"
+        zh: "俄语（白俄罗斯）"
+      - code: ru-kg
+        en: "Russian (Kyrgyzstan)"
+        zh: "俄语（吉尔吉斯斯坦）"
+      - code: ru-kz
+        en: "Russian (Kazakhstan)"
+        zh: "俄语（哈萨克斯坦）"
+      - code: ru-md
+        en: "Russian (Moldova)"
+        zh: "俄语（摩尔多瓦）"
+      - code: ru-ru
+        en: "Russian (Russia)"
+        zh: "俄语（俄罗斯）"
+      - code: ru-ua
+        en: "Russian (Ukraine)"
+        zh: "俄语（乌克兰）"
+  - code: sk
+    default_locale: sk-sk
+    en: "Slovak"
+    zh: "斯洛伐克语"
+    variants:
+      - code: sk-sk
+        en: "Slovak (Slovakia)"
+        zh: "斯洛伐克语（斯洛伐克）"
+  - code: sl
+    default_locale: sl-si
+    en: "Slovenian"
+    zh: "斯洛文尼亚语"
+    variants:
+      - code: sl-si
+        en: "Slovenian (Slovenia)"
+        zh: "斯洛文尼亚语（斯洛文尼亚）"
+  - code: sq
+    default_locale: sq-al
+    en: "Albanian"
+    zh: "阿尔巴尼亚语"
+    variants:
+      - code: sq-al
+        en: "Albanian (Albania)"
+        zh: "阿尔巴尼亚语（阿尔巴尼亚）"
+      - code: sq-mk
+        en: "Albanian (North Macedonia)"
+        zh: "阿尔巴尼亚语（北马其顿）"
+  - code: sr
+    default_locale: sr-cyrl-rs
+    en: "Serbian"
+    zh: "塞尔维亚语"
+    variants:
+      - code: sr-ba
+        en: "Serbian (Bosnia & Herzegovina)"
+        zh: "塞尔维亚语（波斯尼亚和黑塞哥维那）"
+      - code: sr-cyrl
+        en: "Serbian (Cyrillic)"
+        zh: "塞尔维亚语（西里尔文）"
+      - code: sr-cyrl-ba
+        en: "Serbian (Cyrillic, Bosnia & Herzegovina)"
+        zh: "塞尔维亚语（西里尔文，波斯尼亚和黑塞哥维那）"
+      - code: sr-cyrl-me
+        en: "Serbian (Cyrillic, Montenegro)"
+        zh: "塞尔维亚语（西里尔文，黑山）"
+      - code: sr-cyrl-rs
+        en: "Serbian (Cyrillic, Serbia)"
+        zh: "塞尔维亚语（西里尔文，塞尔维亚）"
+      - code: sr-latn
+        en: "Serbian (Latin)"
+        zh: "塞尔维亚语（拉丁文）"
+      - code: sr-latn-ba
+        en: "Serbian (Latin, Bosnia & Herzegovina)"
+        zh: "塞尔维亚语（拉丁文，波斯尼亚和黑塞哥维那）"
+      - code: sr-latn-me
+        en: "Serbian (Latin, Montenegro)"
+        zh: "塞尔维亚语（拉丁文，黑山）"
+      - code: sr-latn-rs
+        en: "Serbian (Latin, Serbia)"
+        zh: "塞尔维亚语（拉丁文，塞尔维亚）"
+      - code: sr-me
+        en: "Serbian (Montenegro)"
+        zh: "塞尔维亚语（黑山）"
+      - code: sr-rs
+        en: "Serbian (Serbia)"
+        zh: "塞尔维亚语（塞尔维亚）"
+  - code: sv
+    default_locale: sv-se
+    en: "Swedish"
+    zh: "瑞典语"
+    variants:
+      - code: sv-ax
+        en: "Swedish (Åland Islands)"
+        zh: "瑞典语（奥兰群岛）"
+      - code: sv-fi
+        en: "Swedish (Finland)"
+        zh: "瑞典语（芬兰）"
+      - code: sv-se
+        en: "Swedish (Sweden)"
+        zh: "瑞典语（瑞典）"
+  - code: sw
+    default_locale: sw-tz
+    en: "Swahili"
+    zh: "斯瓦希里语"
+    variants:
+      - code: sw-cd
+        en: "Swahili (Congo - Kinshasa)"
+        zh: "斯瓦希里语（刚果［金］）"
+      - code: sw-ke
+        en: "Swahili (Kenya)"
+        zh: "斯瓦希里语（肯尼亚）"
+      - code: sw-tz
+        en: "Swahili (Tanzania)"
+        zh: "斯瓦希里语（坦桑尼亚）"
+      - code: sw-ug
+        en: "Swahili (Uganda)"
+        zh: "斯瓦希里语（乌干达）"
+  - code: ta
+    default_locale: ta-in
+    en: "Tamil"
+    zh: "泰米尔语"
+    variants:
+      - code: ta-in
+        en: "Tamil (India)"
+        zh: "泰米尔语（印度）"
+      - code: ta-lk
+        en: "Tamil (Sri Lanka)"
+        zh: "泰米尔语（斯里兰卡）"
+      - code: ta-my
+        en: "Tamil (Malaysia)"
+        zh: "泰米尔语（马来西亚）"
+      - code: ta-sg
+        en: "Tamil (Singapore)"
+        zh: "泰米尔语（新加坡）"
+  - code: th
+    default_locale: th-th
+    en: "Thai"
+    zh: "泰语"
+    variants:
+      - code: th-th
+        en: "Thai (Thailand)"
+        zh: "泰语（泰国）"
+  - code: tl
+    # Filipino fallback for Tagalog. No separate Tagalog locale is listed.
+    default_locale: fil-ph
+    en: "Tagalog"
+    zh: "他加禄语"
+  - code: tr
+    default_locale: tr-tr
+    en: "Turkish"
+    zh: "土耳其语"
+    variants:
+      - code: tr-cy
+        en: "Turkish (Cyprus)"
+        zh: "土耳其语（塞浦路斯）"
+      - code: tr-tr
+        en: "Turkish (Türkiye)"
+        zh: "土耳其语（土耳其）"
+  - code: uk
+    default_locale: uk-ua
+    en: "Ukrainian"
+    zh: "乌克兰语"
+    variants:
+      - code: uk-ua
+        en: "Ukrainian (Ukraine)"
+        zh: "乌克兰语（乌克兰）"
+  - code: ur
+    default_locale: ur-pk
+    en: "Urdu"
+    zh: "乌尔都语"
+    variants:
+      - code: ur-in
+        en: "Urdu (India)"
+        zh: "乌尔都语（印度）"
+      - code: ur-pk
+        en: "Urdu (Pakistan)"
+        zh: "乌尔都语（巴基斯坦）"
+  - code: uz
+    default_locale: uz-latn-uz
+    en: "Uzbek"
+    zh: "乌兹别克语"
+    variants:
+      - code: uz-latn
+        en: "Uzbek (Latin)"
+        zh: "乌兹别克语（拉丁文）"
+      - code: uz-latn-uz
+        en: "Uzbek (Latin, Uzbekistan)"
+        zh: "乌兹别克语（拉丁文，乌兹别克斯坦）"
+  - code: vi
+    default_locale: vi-vn
+    en: "Vietnamese"
+    zh: "越南语"
+    variants:
+      - code: vi-vn
+        en: "Vietnamese (Vietnam)"
+        zh: "越南语（越南）"
+  - code: zh
+    default_locale: zh-hans
+    en: "Chinese"
+    zh: "中文"
+    variants:
+      - code: zh-cn
+        en: "Chinese (China)"
+        zh: "中文（中国）"
+      - code: zh-hans
+        en: "Simplified Chinese"
+        zh: "简体中文"
+      - code: zh-hans-cn
+        en: "Simplified Chinese (China)"
+        zh: "简体中文（中国）"
+      - code: zh-hans-hk
+        en: "Simplified Chinese (Hong Kong SAR China)"
+        zh: "简体中文（中国香港特别行政区）"
+      - code: zh-hans-mo
+        en: "Simplified Chinese (Macao SAR China)"
+        zh: "简体中文（中国澳门特别行政区）"
+      - code: zh-hans-my
+        en: "Simplified Chinese (Malaysia)"
+        zh: "简体中文（马来西亚）"
+      - code: zh-hans-sg
+        en: "Simplified Chinese (Singapore)"
+        zh: "简体中文（新加坡）"
+      - code: zh-hant
+        en: "Traditional Chinese"
+        zh: "繁体中文"
+      - code: zh-hant-hk
+        en: "Traditional Chinese (Hong Kong SAR China)"
+        zh: "繁体中文（中国香港特别行政区）"
+      - code: zh-hant-mo
+        en: "Traditional Chinese (Macao SAR China)"
+        zh: "繁体中文（中国澳门特别行政区）"
+      - code: zh-hant-my
+        en: "Traditional Chinese (Malaysia)"
+        zh: "繁体中文（马来西亚）"
+      - code: zh-hant-tw
+        en: "Traditional Chinese (Taiwan, China)"
+        zh: "繁体中文（中国台湾）"
+      - code: zh-hk
+        en: "Chinese (Hong Kong SAR China)"
+        zh: "中文（中国香港特别行政区）"
+      - code: zh-mo
+        en: "Chinese (Macao SAR China)"
+        zh: "中文（中国澳门特别行政区）"
+      - code: zh-tw
+        en: "Chinese (Taiwan, China)"
+        zh: "中文（中国台湾）"

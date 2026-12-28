@@ -1,97 +1,49 @@
 ---
 title: Language
-description: QWeather supports 30+ popular languages and local official languages. Learn how to query data in different languages.
+description: Find the language and locale codes QWeather supports and learn how to use them to request data.
 aliases:
 - "/docs/start/language/"
 translationKey: res-lang
 ---
 
-QWeather supports 30+ languages and the official language of the country or region where it is located.
+QWeather supports a range of languages. The API accepts language tags that follow [BCP 47](https://www.rfc-editor.org/rfc/rfc5646.html) and use valid combinations of subtags from the [IANA Language Subtag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). Language tags are case-insensitive and must use hyphens (`-`) to separate subtags.
 
-## Default language
+## Default language {#default-language}
 
-Multi-language is optional, the default value is the official language of the country or region, if there is no official language or there are multiple official languages, we will choose the most popular or widely used language, for example:
+Setting a language is optional. The default is the official language of the country or region. Where there is no official language or there are several, QWeather selects the most widely used language.
 
-- New York: English
-- Montreal: English
-- Bengaluru: Hindi
+## Fallback order {#fallback-order}
 
-## Fallback order
+Language availability varies by data type. When data is unavailable in the requested language, the API uses the next available language in the order below.
 
-If some data does not respond to your language setting, it will fall back to the next supported language in the following order:
+**If you omit the language**
 
-Multi-language **is not set**, the default language will be used, the order is:
+```text
+1. Local official language
 
-```
-Official language > English
+2. English
 ```
 
-A specified language **is set**, the order is:
+**If you specify a language**
 
-```
-Specified language > Official language > English
-```
+```text
+1. Requested language
 
-## Exception
+2. Base language of requested language
 
-Most of the data supports multi-language and official languages, the following table lists which data cannot fully support multi-language.
+3. Local official language
 
-| Data                                                               | Supported Languages |
-| ------------------------------------------------------------------ | ------------------- |
-| [Weather Indices](/en/docs/api/indices/)                           | Chinese, English    |
-| [Minutely Forecast](/en/docs/api/minutely/minutely-precipitation/) | Chinese, English    |
-
-## Language code
-
-You can specify the language of the data using the query parameter `lang`, here is the multi-language code in the API or SDK.
-
-| Language name | API code | iOS Lang |Android Lang  |
-| --------------| -------------| ------------- | ----------- |
-| Simplified Chinese | zh-hans, zh |ZH |ZH_HANS |
-| Traditional Chinese | zh-hant |ZHHANT |ZH_HANT |
-| English | en |EN |EN |
-| German | de |DE |DE |
-| Spanish | es |ES |ES |
-| French | fr |FR |FR |
-| Italian | it |IT |IT |
-| Japanese | ja |JA |JA |
-| Korean | ko |KO |KO |
-| Russian | ru |RU |RU |
-| Hindi | hi |HI |HI |
-| Thai | th |TH |TH |
-| Arabic | ar |AR |AR |
-| Portuguese | pt |PT |PT |
-| Bengali | bn |BN |BN |
-| Malay | ms |MS |MS |
-| Dutch | nl |NL |NL |
-| Greek | el |EL |EL |
-| Latin | la |LA |LA |
-| Swedish | sv |SV |SV |
-| Indonesian | id |ID |ID |
-| Polish | pl |PL |PL |
-| Turkish | tr |TR |TR |
-| Czech | cs |CS |CS |
-| Estonian | et |ET |ET |
-| Vietnamese | vi |VI |VI |
-| Filipino | fil |FIL |FIL |
-| Finnish | fi |FI |FI |
-| Hebrew | he |HE |HE |
-| Icelandic | is |IS |IS |
-| Norwegian | nb |NB |NB |
-
-## Sample Code:
-
-Swift
-```swift
-let _ = Lang.ZH_HANS
+4. English
 ```
 
-Objective-C
-```objc
-Lang lang = LangZH_HANS; 
-```
+## Mixed language responses {#mixed-language-responses}
 
-Java
-```java
-Lang lang = Lang.ZH_HANS; 
-```
+A single response can contain more than one language. The API uses the requested language for fields with translations. Human-written text and other free-form descriptions may appear in their original language.
+
+For example, when you request a weather alert for New York with `lang=zh-hans`, the alert event name may appear in Simplified Chinese while the details written by the issuing agency remain in English.
+
+## Supported languages {#supported-language}
+
+The table lists the languages and locales QWeather supports for most standard fields. The API may also return text in languages outside this list, such as local-language alert messages or city names.
+
+{{< language-table >}}
