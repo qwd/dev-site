@@ -415,10 +415,10 @@ echo "$jwt"
 
 ## API KEY
 
-API KEY是一种常见、操作简单的身份认证方式。相比较JWT而言，API KEY在一些场景下安全性较低。
+API KEY是一种常见、操作简单的身份认证方式。相比较 JWT 而言，API KEY在一些场景下安全性较低。
 
-> **注意：** 为了提高安全性，SDK 5+将不再支持API KEY。从2027年1月1日起，我们将限制使用API KEY进行身份认证的每日请求数量。
-{.bqwarning}
+> **注意：** SDK 5+ 不支持 API KEY 的认证方式。
+
 ### 生成API KEY {#generate-api-key}
 
 你可以登录控制台快速的生成API KEY：

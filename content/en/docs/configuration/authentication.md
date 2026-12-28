@@ -406,7 +406,7 @@ echo "$jwt"
 
 API KEY is a common and simple authentication method. Compared to JWT, API KEY is less secure in some scenarios.
 
-> **Note:** To improve security, we will limit the volume of daily requests for authentication using API KEY from 2027-01-01.
+> **Note:** SDK v5+ does not support authentication using API KEY.
 
 ### Generate API KEY
 
