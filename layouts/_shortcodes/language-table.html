@@ -1,0 +1,38 @@
+{{- $lang := .Page.Language.Lang -}}
+{{- $isZh := eq $lang "zh" -}}
+{{- $data := index hugo.Data "supported-language" -}}
+<table>
+  <thead>
+    <tr>
+      <th scope="col">{{ cond $isZh "语言" "Language" }}</th>
+      <th scope="col">{{ cond $isZh "语言代码" "Language code" }}</th>
+      <th scope="col">{{ cond $isZh "本地化名称" "Locale name" }}</th>
+      <th scope="col">{{ cond $isZh "本地化代码" "Locale code" }}</th>
+    </tr>
+  </thead>
+  {{- range $data.languages }}
+    {{- $language := . }}
+  <tbody>
+    {{- with .variants }}
+      {{- $rows := len . }}
+      {{- range $i, $variant := . }}
+    <tr>
+        {{- if eq $i 0 }}
+      <th scope="rowgroup" rowspan="{{ $rows }}" class="px-[10px] py-[5px] text-left align-top font-normal">{{ index $language $lang }}</th>
+      <td rowspan="{{ $rows }}" class="align-top"><code>{{ $language.code }}</code></td>
+        {{- end }}
+      <td>{{ index $variant $lang }}</td>
+      <td><code>{{ $variant.code }}</code></td>
+    </tr>
+      {{- end }}
+    {{- else }}
+    <tr>
+      <th scope="row" class="px-[10px] py-[5px] text-left align-top font-normal">{{ index $language $lang }}</th>
+      <td><code>{{ $language.code }}</code></td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    {{- end }}
+  </tbody>
+  {{- end }}
+</table>
